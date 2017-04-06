@@ -1,3 +1,2 @@
 Projects
 
-Aerated Manure Composting
